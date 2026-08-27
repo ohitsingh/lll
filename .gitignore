@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Chroma vector store
+data/vector_store/
+
+# FAISS vector store
+faiss_store/
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Local RAG documents
+data/*.pdf
